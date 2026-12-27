@@ -228,6 +228,7 @@ _A hand-picked collection of the finest of resources for the most awesome of age
 
 - [My Claude Code Setup](https://github.com/pedrohcgs/claude-code-my-workflow) by [Pedro H. C. Sant'Anna](https://github.com/pedrohcgs) - A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols. Great use of orchestration patterns and great documentation.  
 <img src="https://img.shields.io/github/created-at/pedrohcgs/claude-code-my-workflow?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="created">&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/pedrohcgs/claude-code-my-workflow?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit">&nbsp;&nbsp;<img src="https://img.shields.io/github/license/pedrohcgs/claude-code-my-workflow?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">&nbsp;&nbsp;<img src="https://img.shields.io/github/stars/pedrohcgs/claude-code-my-workflow?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 ## Providers, Runtime & Integration Infrastructure
 
